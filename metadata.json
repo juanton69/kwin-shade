@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "juanton@wahcha.com",
+                "Name": "John Dowling"
+            }
+        ],
+        "BugReportUrl": "https://github.com/juanton69/kwin-shade/issues",
+        "Description": "Roll a window up to its titlebar by scrolling on the titlebar",
+        "Icon": "window-shade",
+        "Id": "kwinshade",
+        "License": "MIT",
+        "Name": "KWin Shade",
+        "Version": "1.0.0",
+        "Website": "https://github.com/juanton69/kwin-shade"
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}
